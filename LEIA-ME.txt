@@ -1,0 +1,49 @@
+VOICE STUDIO
+Clonagem de voz, texto para voz, diálogo com várias vozes e transcrição.
+Tudo roda no seu computador; depois de instalado não precisa de internet.
+
+
+O QUE VOCÊ PRECISA
+
+  - Windows 10 ou 11
+  - Python 3.10, 3.11 ou 3.12  (https://www.python.org/downloads/
+    na instalação, marque "Add python.exe to PATH")
+  - Placa NVIDIA com 6 GB de VRAM ou mais (recomendado 8 GB).
+    Sem placa NVIDIA o app funciona, mas gera áudio bem mais devagar.
+  - Cerca de 15 GB livres em disco e internet para a instalação (~8 GB de download)
+
+
+COMO INSTALAR
+
+  1. Coloque esta pasta onde quiser (por exemplo, em Documentos).
+  2. Dê dois cliques em  instalar.bat  e espere terminar.
+     Ele instala as bibliotecas, baixa os modelos de IA e cria o atalho
+     "Voice Studio" na Área de Trabalho. Leva de 15 a 40 minutos, conforme a internet.
+  3. Abra pelo atalho "Voice Studio".
+
+  Se a instalação for interrompida, é só rodar o instalar.bat de novo:
+  ele continua de onde parou.
+
+
+PRIMEIRO USO
+
+  - Ao abrir, o app carrega os modelos sozinho (uns 30 segundos). Quando a barra
+    lateral mostrar "Modelo pronto", pode gerar.
+  - A biblioteca já vem com 16 vozes de exemplo. Para usar a sua, vá em
+    Clone de Voz, escolha um áudio de 5 a 10 segundos e salve na biblioteca.
+  - "Modelo em espera" não é erro: o app tira o modelo da memória quando fica
+    parado e carrega de novo, sozinho, na próxima geração.
+
+
+ONDE FICAM SUAS COISAS
+
+  data\voices     suas vozes salvas
+  output          áudios exportados (dá para mudar em Configurações de exportação)
+
+  Para levar tudo para outro computador, copie a pasta  data .
+
+
+USO RESPONSÁVEL
+
+  Clone apenas a sua própria voz ou a de quem autorizou. Não use o app para se
+  passar por outra pessoa.

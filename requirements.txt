@@ -1,0 +1,12 @@
+# O PyTorch é instalado antes pelo instalar.py (versão com GPU NVIDIA quando houver).
+omnivoice>=0.2.1
+PySide6>=6.6
+transformers
+accelerate
+huggingface_hub
+soundfile>=0.12
+sounddevice>=0.4
+pedalboard>=0.9
+librosa>=0.10
+num2words>=0.5
+numpy

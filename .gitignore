@@ -1,0 +1,18 @@
+# Ambiente e caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Dados de cada instalação: vozes do usuário, configuração (inclui a chave do Webhook) e logs
+data/
+output/
+
+# Atalho criado pelo instalador (aponta para caminhos desta máquina)
+*.lnk
+
+# Editor / sistema
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
